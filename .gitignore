@@ -1,0 +1,13 @@
+tmp
+.env
+node_modules
+.venv*
+.ven*
+backend/__pycache__/
+dku_utils
+webaiku
+.vscode/settings.json
+.DS_Store
+.npmrc
+venv
+requirements.local.txt
